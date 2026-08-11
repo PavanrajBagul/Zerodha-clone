@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.all{
+  color: rgba(53, 52, 52, 0.727);
+  display: block;
+  margin-bottom: 0.25px;
+  text-decoration: none;
+}
+.contact{
+  color: rgba(53, 52, 52, 0.727);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.contact:hover{
+  color: #387ED1;
+  cursor: pointer;
+}
+.all:hover{
+  color: #387ED1;
+  cursor: pointer;
+}
+.pricingOne p{
+  font-size: 0.8em;
+  
+}
+.supportOne a{
+  text-decoration: none;
+  line-height: 2.5em;
+  
+}
+.container-support{
+  color: white;
+}
